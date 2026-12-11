@@ -1,0 +1,17 @@
+{
+  "name": "dhondooo-mcp-sync",
+  "owner": {
+    "name": "Yasir Ali"
+  },
+  "metadata": {
+    "description": "Generate OpenCode's opencode.jsonc from Claude Code's .mcp.json so both load the same MCP servers, with a --check mode for CI and a --warm mode that avoids corrupting the npx cache. Standard-library Python, tested.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mcp-sync",
+      "source": "./",
+      "description": "Generate OpenCode's opencode.jsonc from Claude Code's .mcp.json so both load the same MCP servers, with a --check mode for CI and a --warm mode that avoids corrupting the npx cache. Standard-library Python, tested."
+    }
+  ]
+}

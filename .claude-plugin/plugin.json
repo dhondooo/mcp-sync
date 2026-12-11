@@ -1,0 +1,9 @@
+{
+  "name": "mcp-sync",
+  "version": "1.0.0",
+  "description": "Generate OpenCode's opencode.jsonc from Claude Code's .mcp.json so both load the same MCP servers, with a --check mode for CI and a --warm mode that avoids corrupting the npx cache. Standard-library Python, tested.",
+  "author": {
+    "name": "Yasir Ali"
+  },
+  "license": "MIT"
+}
